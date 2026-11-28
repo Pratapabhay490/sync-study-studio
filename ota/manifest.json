@@ -1,9 +1,9 @@
 {
   "native": {
-    "latestVersionCode": 28,
-    "latestVersionName": "25.18",
+    "latestVersionCode": 29,
+    "latestVersionName": "25.19",
     "updateUrl": "https://play.google.com/store/apps/details?id=com.syncstudy.app",
-    "apkUrl": "https://github.com/Pratapabhay490/sync-study-studio/releases/download/v25.18/syncstudy-25.18.apk"
+    "apkUrl": "https://github.com/Pratapabhay490/sync-study-studio/releases/download/v25.19/syncstudy-25.19.apk"
   },
   "web": {
     "version": "25.17",
