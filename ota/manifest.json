@@ -6,8 +6,8 @@
     "apkUrl": "https://github.com/Pratapabhay490/sync-study-studio/releases/download/v25.19/syncstudy-25.19.apk"
   },
   "web": {
-    "version": "25.21",
-    "url": "https://syncstudy.pages.dev/ota-bundle-25.21.zip",
-    "checksum": "7e07e3f36a6b0eff5996c3e7986cb47fbc59e4656dded2c3ad3b0aa03d634a03"
+    "version": "25.22",
+    "url": "https://syncstudy.pages.dev/ota-bundle-25.22.zip",
+    "checksum": "c792d57cbcc47de3f08158704edced185ee73a903e004d94dd374c031626fefa"
   }
 }
